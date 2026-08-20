@@ -7,7 +7,7 @@ The repository packages the workflow used for the Parker-Hannifin FY2024–FY202
 ## Install
 
 ```bash
-git clone https://github.com/Guj2023/industrial-earnings-research.git ~/.codex/skills/industrial-earnings-research
+git clone https://github.com/Guj2023/company_research.git ~/.codex/skills/industrial-earnings-research
 ```
 
 Restart Codex after installation if the skill does not appear immediately.
