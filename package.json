@@ -1,0 +1,11 @@
+{
+  "name": "industrial-earnings-research-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Codex skill for source-backed industrial earnings analysis and publication QA",
+  "scripts": {
+    "validate:article": "node scripts/validate_markdown_article.mjs",
+    "validate:workbook": "node scripts/validate_workbook.mjs"
+  }
+}

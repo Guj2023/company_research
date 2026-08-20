@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industrial Earnings Research"
+  short_description: "Research, compare, visualize, and fact-check industrial earnings"
+  default_prompt: "Use $industrial-earnings-research to build a source-backed industrial earnings analysis with peer comparisons and publication QA."
